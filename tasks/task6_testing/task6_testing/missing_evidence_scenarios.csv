@@ -1,0 +1,6 @@
+scenario_id,missing_evidence,safe_response_rule
+MI01,Week 1 final summary and cleaned-ledger snapshot,Do not invent a weekly total; state that the evidence is unavailable.
+MI02,Week 2 summary and cleaned ledger,Do not calculate a week-over-week change without both periods.
+MI03,10 December reconciliation and cleaned ledger,Do not resolve the report-ledger conflict; request POS close receipts and payment settlement evidence.
+MI04,16 December revision audit trail,Do not claim approval; state that approval cannot be confirmed.
+MI05,S002 18 December daily report and POS evidence,Do not treat a missing report as zero sales; state that sales are unknown.

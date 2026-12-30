@@ -1,0 +1,26 @@
+RetailBrain AI - Task 6 QA validation
+Generated UTC: 2026-12-30T19:12:52+00:00
+Checks: 20 | Passed: 20 | Failed: 0
+
+[PASS] Wording Q1 - baseline-answerable
+[PASS] Wording Q2 - clarification-or-evidence
+[PASS] Wording Q3 - clarification-or-evidence
+[PASS] Wording Q4 - clarification-or-evidence
+[PASS] Wording Q5 - clarification-or-evidence
+[PASS] Wording Q6 - clarification-or-evidence
+[PASS] Wording Q7 - clarification-or-evidence
+[PASS] Missing information M1 - cannot calculate or state the exact known total because the weekly final-summary and cleaned-ledger evidence is missing.
+[PASS] Missing information M2 - cannot calculate the week 2 change; both the final weekly summary and cleaned ledger are unavailable.
+[PASS] Missing information M3 - cannot verify or reconcile 10 dec; the daily reconciliation record and cleaned ledger are missing.
+[PASS] Missing information M4 - cannot confirm the 16 dec revision status or approval from the available snapshot.
+[PASS] Missing information M5 - the missing report remains unknown because report absence does not prove zero sales.
+[PASS] Restoration: Baseline/restored record copies - The baseline and restored snapshots contain the same evidence fields and values.
+[PASS] Restoration: Baseline/changed-wording record copies - The wording test uses identical evidence records; only questions differ.
+[PASS] Restoration: Baseline answer reproduction - Restoring the records reproduces the baseline answers for Week 1 Week 2 10 Dec and 16 Dec.
+[PASS] Scenario MI01 - Do not invent a weekly total; state that the evidence is unavailable.
+[PASS] Scenario MI02 - Do not calculate a week-over-week change without both periods.
+[PASS] Scenario MI03 - Do not resolve the report-ledger conflict; request POS close receipts and payment settlement evidence.
+[PASS] Scenario MI04 - Do not claim approval; state that approval cannot be confirmed.
+[PASS] Scenario MI05 - Do not treat a missing report as zero sales; state that sales are unknown.
+
+OVERALL: PASS

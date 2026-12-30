@@ -1,2 +1,0 @@
-store_id,report_date,expected,received,interpretation
-S002,2026-12-18,TRUE,FALSE,Absence is unknown sales not zero sales

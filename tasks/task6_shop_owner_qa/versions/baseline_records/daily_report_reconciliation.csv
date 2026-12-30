@@ -1,2 +1,0 @@
-report_id,report_date,store_id,reported_transactions,reported_units,reported_revenue_inr,retained_transactions,retained_units,retained_net_sales_inr,reconciliation_result
-RPT-20261210-S001,2026-12-10,S001,0,0,0.0,13,36.0,1630.0,DOES_NOT_MATCH

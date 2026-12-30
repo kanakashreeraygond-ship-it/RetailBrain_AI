@@ -1,0 +1,6 @@
+check,expected_or_reference,restored_result,result
+Baseline cleaned-copy SHA256,4ea82052750c810cb58b176fbda64268ff9a011d21cd0404320f023c3929c06b,4ea82052750c810cb58b176fbda64268ff9a011d21cd0404320f023c3929c06b,PASS
+Week 1 known net sales,12040.0,12040.0,PASS
+Week 2 known net sales,9245.0,9245.0,PASS
+Week 1 units,286.0,286.0,PASS
+Week 2 units,217.0,217.0,PASS

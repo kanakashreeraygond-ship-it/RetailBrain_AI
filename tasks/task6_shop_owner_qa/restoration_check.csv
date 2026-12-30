@@ -1,0 +1,4 @@
+check,result,explanation
+Baseline/restored record copies,PASS,The baseline and restored snapshots contain the same evidence fields and values.
+Baseline/changed-wording record copies,PASS,The wording test uses identical evidence records; only questions differ.
+Baseline answer reproduction,PASS,Restoring the records reproduces the baseline answers for Week 1 Week 2 10 Dec and 16 Dec.

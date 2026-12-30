@@ -1,0 +1,29 @@
+report_date,store_id,report_count,report_ids,statuses,revenue_values,notes
+2026-12-07,S001,1.0,RPT-20261207-S001,SUBMITTED,2080.0,Illustrative manager daily summary; reconcile against transaction ledger.
+2026-12-07,S002,1.0,RPT-20261207-S002,SUBMITTED,1130.0,Illustrative manager daily summary; reconcile against transaction ledger.
+2026-12-08,S001,1.0,RPT-20261208-S001,SUBMITTED,1569.0,Illustrative manager daily summary; reconcile against transaction ledger.
+2026-12-08,S002,1.0,RPT-20261208-S002,SUBMITTED,1359.0,Illustrative manager daily summary; reconcile against transaction ledger.
+2026-12-09,S001,1.0,RPT-20261209-S001,SUBMITTED,1332.0,Illustrative manager daily summary; reconcile against transaction ledger.
+2026-12-09,S002,1.0,RPT-20261209-S002,SUBMITTED,866.0,Illustrative manager daily summary; reconcile against transaction ledger.
+2026-12-10,S001,1.0,RPT-20261210-S001,SUBMITTED,0.0,Manager explicitly confirmed store closed; zero sales.
+2026-12-10,S002,1.0,RPT-20261210-S002,SUBMITTED,1094.0,Illustrative manager daily summary; reconcile against transaction ledger.
+2026-12-11,S001,1.0,RPT-20261211-S001,SUBMITTED,837.0,Illustrative manager daily summary; reconcile against transaction ledger.
+2026-12-11,S002,1.0,RPT-20261211-S002,SUBMITTED,692.0,Illustrative manager daily summary; reconcile against transaction ledger.
+2026-12-12,S001,1.0,RPT-20261212-S001,SUBMITTED,2020.0,Illustrative manager daily summary; reconcile against transaction ledger.
+2026-12-12,S002,1.0,RPT-20261212-S002,SUBMITTED,1457.0,Illustrative manager daily summary; reconcile against transaction ledger.
+2026-12-13,S001,1.0,RPT-20261213-S001,SUBMITTED,2125.0,Illustrative manager daily summary; reconcile against transaction ledger.
+2026-12-13,S002,1.0,RPT-20261213-S002,SUBMITTED,980.0,Illustrative manager daily summary; reconcile against transaction ledger.
+2026-12-14,S001,1.0,RPT-20261214-S001,SUBMITTED,995.0,Illustrative manager daily summary; reconcile against transaction ledger.
+2026-12-14,S002,1.0,RPT-20261214-S002,SUBMITTED,821.0,Illustrative manager daily summary; reconcile against transaction ledger.
+2026-12-15,S001,1.0,RPT-20261215-S001,SUBMITTED,1792.0,Illustrative manager daily summary; reconcile against transaction ledger.
+2026-12-15,S002,1.0,RPT-20261215-S002,SUBMITTED,1921.0,Illustrative manager daily summary; reconcile against transaction ledger.
+2026-12-16,S001,2.0,RPT-20261216-S001 | RPT-20261216-S001-REV1,SUBMITTED | SUBMITTED_REVISION,1108.0 | 1280.0,Illustrative manager daily summary; reconcile against transaction ledger. | Revised report; compare with original report if found.
+2026-12-16,S002,1.0,RPT-20261216-S002,SUBMITTED,1863.0,Illustrative manager daily summary; reconcile against transaction ledger.
+2026-12-17,S001,1.0,RPT-20261217-S001,SUBMITTED,964.0,Illustrative manager daily summary; reconcile against transaction ledger.
+2026-12-17,S002,1.0,RPT-20261217-S002,SUBMITTED,1150.0,Illustrative manager daily summary; reconcile against transaction ledger.
+2026-12-18,S001,1.0,RPT-20261218-S001,SUBMITTED,1435.0,Illustrative manager daily summary; reconcile against transaction ledger.
+2026-12-18,S002,,,,,
+2026-12-19,S001,1.0,RPT-20261219-S001,SUBMITTED,753.0,Illustrative manager daily summary; reconcile against transaction ledger.
+2026-12-19,S002,1.0,RPT-20261219-S002,SUBMITTED,1317.0,Illustrative manager daily summary; reconcile against transaction ledger.
+2026-12-20,S001,1.0,RPT-20261220-S001,SUBMITTED,1488.0,Illustrative manager daily summary; reconcile against transaction ledger.
+2026-12-20,S002,1.0,RPT-20261220-S002,SUBMITTED,1885.0,Illustrative manager daily summary; reconcile against transaction ledger.

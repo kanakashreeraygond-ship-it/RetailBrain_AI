@@ -1,0 +1,6 @@
+product_id,product_name,source_rows,distinct_transaction_ids,raw_units,preliminary_revenue_inr,rows_with_uncomputable_revenue
+,,1,1,1.0,40.0,0
+B001,White Bread,148,146,499.0,22660.0,1
+B002,Whole-Wheat Bread,114,110,568.0,26140.0,1
+B003,Multigrain Bread,44,42,117.0,6630.0,0
+B999,,1,1,1.0,50.0,0

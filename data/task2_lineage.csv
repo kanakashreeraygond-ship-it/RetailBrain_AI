@@ -1,0 +1,8 @@
+output_file,source_records,transformation_or_traceability
+combined_raw_sales.csv,sales_raw.csv + stores.csv + products.csv,Left joins on store_id and product_id; all 308 sales source rows retained.
+preliminary_summary_by_store.csv,combined_raw_sales.csv,Grouped by store_id and store_name; raw rows and distinct transaction IDs shown.
+preliminary_summary_by_product.csv,combined_raw_sales.csv,Grouped by product_id and product_name; raw rows and units shown.
+preliminary_summary_by_channel.csv,combined_raw_sales.csv,Grouped by channel; invalid/missing channel categories retained.
+preliminary_overall_summary.csv,combined_raw_sales.csv,Unverified total over all rows with computable line revenue.
+report_coverage_check.csv,daily_reports.csv + expected date/store grid,28 expected store-days compared to submitted report rows; revisions kept visible.
+preliminary_uncertainties.csv,sales_raw.csv + daily_reports.csv,Known limitations listed without cleaning source records.

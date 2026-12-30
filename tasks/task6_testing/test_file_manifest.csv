@@ -1,0 +1,6 @@
+file,purpose
+baseline_restored.csv,Pristine copy of Task 4 cleaned dataset used as the baseline for Task 6 tests.
+scenario_missing_one_transaction.csv,Test copy with one retained S001 transaction removed.
+scenario_missing_10_december_records.csv,Test copy with all retained S001 10 December transactions removed.
+scenario_missing_channel.csv,Test copy with one ONLINE channel value blanked.
+scenario_missing_daily_report.csv,Test copy with one daily report removed.

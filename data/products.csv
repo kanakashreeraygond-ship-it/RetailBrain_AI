@@ -1,0 +1,4 @@
+product_id,product_name,regular_price_inr,unit
+B001,White Bread,40.0,loaf
+B002,Whole-Wheat Bread,50.0,loaf
+B003,Multigrain Bread,60.0,loaf

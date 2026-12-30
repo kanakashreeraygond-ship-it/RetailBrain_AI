@@ -1,0 +1,9 @@
+uncertainty_or_issue,why_it_matters
+Duplicate uploads,8 repeated transaction IDs have separate source_row_id values; preliminary totals may double count.
+Genuine similar purchases,ROW0071 and ROW0072 share date/store/product/quantity but have different customer IDs; do not deduplicate by similarity alone.
+Bulk order,100-loaf college event order is unusual but labelled as a genuine event order; retain and report separately for demand analysis.
+Missing report,S002 report for 2026-12-18 is absent; sales for that store-day are unknown.
+Confirmed zero sales,S001 report for 2026-12-10 confirms closure and zero sales; this is not missing.
+Invalid or missing fields,"Sales rows include missing values, malformed dates/IDs, invalid foreign keys and implausible numeric values."
+Daily report reconciliation,Manager report totals are illustrative and may disagree with the transaction ledger; investigate rather than forcing a match.
+Revenue basis,Preliminary revenue uses quantity × (unit price − per-unit discount) where numeric values exist; invalid values remain unverified.

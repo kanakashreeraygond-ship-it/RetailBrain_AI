@@ -1,0 +1,13 @@
+dataset,field,definition_and_rule
+sales_raw,source_row_id,Unique row in exported source file; duplicate uploads have different source_row_id.
+sales_raw,transaction_id,Business transaction identifier; duplicate uploads repeat this value.
+sales_raw,order_id,Online order identifier; blank for counter sales.
+sales_raw,transaction_date,Date of sale; ISO YYYY-MM-DD expected.
+sales_raw,store_id,Foreign key to stores.csv.
+sales_raw,product_id,Foreign key to products.csv.
+sales_raw,channel,COUNTER or ONLINE expected.
+sales_raw,quantity,Number of loaves; positive integer expected for sales.
+sales_raw,unit_price_inr,Price per loaf before discount.
+sales_raw,discount_inr_per_unit,Discount per loaf; 0 to unit price.
+daily_reports,report_status,SUBMITTED indicates report received; absence of expected date/store row means missing report.
+daily_reports,reported_revenue_inr,Manager-reported daily revenue; reconcile with cleaned transactions.

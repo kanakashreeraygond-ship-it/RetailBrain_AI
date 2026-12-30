@@ -1,0 +1,24 @@
+source_row_id,transaction_id,order_id,transaction_date,store_id,product_id,channel,customer_id,quantity,unit_price_inr,discount_inr_per_unit,order_type,upload_batch,source_system,cleaning_status,reason_for_quarantine_or_exclusion
+ROW0002,TX0002,,2026-12-14,S002,B002,COUNTER,C041,,50.0,10.0,REGULAR,BATCH-01,POS,QUARANTINED_MISSING_QUANTITY,Quantity is missing or non-numeric.
+ROW0003,TX0003,ON0003,2026-12-14,S009,B002,ONLINE,C040,2.0,50.0,0.0,REGULAR,BATCH-01,WEB,QUARANTINED_NONCOMPLETED_ONLINE_ORDER,Online order extract marks transaction TX0003 as CANCELLED.
+ROW0004,TX0004,ON0004,2026-12-13,S002,,ONLINE,C057,1.0,40.0,0.0,REGULAR,BATCH-01,WEB,QUARANTINED_NONCOMPLETED_ONLINE_ORDER,Online order extract marks transaction TX0004 as REFUNDED.
+ROW0005,TX0005,ON0005,32/13/2026,S001,B003,ONLINE,C071,4.0,60.0,5.0,REGULAR,BATCH-01,WEB,QUARANTINED_INVALID_DATE,Transaction date cannot be parsed.
+ROW0006,TX0006,,2026-12-17,S001,B001,COUNTER,C062,1.0,-40.0,5.0,REGULAR,BATCH-01,POS,QUARANTINED_INVALID_DISCOUNT,Unit price is zero or negative; receipt/credit-note evidence is needed. | Discount per unit ₹5 is outside the valid range 0 to unit price.
+ROW0007,TX0007,,2026-12-19,S002,B001,COUNTER,C043,-3.0,40.0,0.0,REGULAR,BATCH-01,POS,QUARANTINED_NONPOSITIVE_QUANTITY,Quantity is zero or negative; sale/void/return treatment is not established.
+ROW0008,TX0008,,2026-12-18,S001,B001,COUNTER,C061,1.0,4000.0,0.0,REGULAR,BATCH-01,POS,QUARANTINED_PRICE_OUTLIER,Unit price ₹4000 is far above the product master prices.
+ROW0009,TX0009,,2026-12-20,S002,B002,COUNTER,C075,250.0,50.0,5.0,REGULAR,BATCH-01,POS,QUARANTINED_CONFLICTING_TRANSACTION,Same transaction ID appears with conflicting transaction details; cannot determine authoritative quantity/value from available files.
+ROW0011,TX0011,ON0011,2026-12-18,S001,B002,ONLINE,C064,1.0,50.0,75.0,REGULAR,BATCH-01,WEB,QUARANTINED_INVALID_DISCOUNT,Discount per unit ₹75 is outside the valid range 0 to unit price.
+ROW0012,,,2026-12-10,S001,B002,COUNTER,C011,5.0,50.0,0.0,REGULAR,BATCH-01,POS,QUARANTINED_MISSING_TRANSACTION_ID,Transaction ID is missing; transaction cannot be uniquely traced.
+ROW0013,TX0013,ON0013,2026-12-13,,B002,ONLINE,C058,4.0,50.0,0.0,REGULAR,BATCH-01,WEB,QUARANTINED_MISSING_STORE,Store ID is missing; store attribution cannot be verified.
+ROW0015,TX0015,,2026-12-20,S001,B003,COUNTER,C006,0.0,60.0,10.0,REGULAR,BATCH-01,POS,QUARANTINED_NONPOSITIVE_QUANTITY,Quantity is zero or negative; sale/void/return treatment is not established.
+ROW0016,TX0016,,2026-12-18,S001,B999,COUNTER,C071,1.0,50.0,0.0,REGULAR,BATCH-01,POS,QUARANTINED_INVALID_PRODUCT,Product ID B999 is not present in the product master.
+ROW0018,TX0018,,2026-12-08,S002,B001,COUNTER,C046,1.0,,10.0,REGULAR,BATCH-01,POS,QUARANTINED_MISSING_PRICE,Unit price is missing.
+ROW0019,TX0019,,2026-12-20,S002,B001,COUNTER,C028,1.0,40.0,-5.0,REGULAR,BATCH-01,POS,QUARANTINED_INVALID_DISCOUNT,Discount per unit ₹-5 is outside the valid range 0 to unit price.
+DUPROW001,TX0009,,2026-12-20,S002,B002,COUNTER,C075,2.0,50.0,5.0,REGULAR,RETRY-BATCH-01,POS,QUARANTINED_CONFLICTING_TRANSACTION,Same transaction ID appears with conflicting transaction details; cannot determine authoritative quantity/value from available files.
+DUPROW002,TX0032,ON0032,2026-12-16,S001,B002,ONLINE,C070,4.0,50.0,10.0,REGULAR,RETRY-BATCH-01,WEB,EXCLUDED_DUPLICATE_UPLOAD,Same transaction ID and same transaction details as the original batch row; retry-batch copy.
+DUPROW003,TX0059,,2026-12-08,S001,B003,COUNTER,C076,5.0,60.0,10.0,REGULAR,RETRY-BATCH-01,POS,EXCLUDED_DUPLICATE_UPLOAD,Same transaction ID and same transaction details as the original batch row; retry-batch copy.
+DUPROW004,TX0091,,2026-12-07,S002,B002,COUNTER,C009,1.0,50.0,0.0,REGULAR,RETRY-BATCH-01,POS,EXCLUDED_DUPLICATE_UPLOAD,Same transaction ID and same transaction details as the original batch row; retry-batch copy.
+DUPROW005,TX0122,ON0122,2026-12-15,S002,B001,ONLINE,C040,5.0,40.0,10.0,REGULAR,RETRY-BATCH-01,WEB,EXCLUDED_DUPLICATE_UPLOAD,Same transaction ID and same transaction details as the original batch row; retry-batch copy.
+DUPROW006,TX0161,,2026-12-11,S001,B003,COUNTER,C012,4.0,60.0,0.0,REGULAR,RETRY-BATCH-01,POS,EXCLUDED_DUPLICATE_UPLOAD,Same transaction ID and same transaction details as the original batch row; retry-batch copy.
+DUPROW007,TX0212,,2026-12-10,S002,B001,COUNTER,C064,4.0,40.0,0.0,REGULAR,RETRY-BATCH-01,POS,EXCLUDED_DUPLICATE_UPLOAD,Same transaction ID and same transaction details as the original batch row; retry-batch copy.
+DUPROW008,TX0261,,2026-12-19,S002,B002,COUNTER,C075,1.0,50.0,0.0,REGULAR,RETRY-BATCH-01,POS,EXCLUDED_DUPLICATE_UPLOAD,Same transaction ID and same transaction details as the original batch row; retry-batch copy.

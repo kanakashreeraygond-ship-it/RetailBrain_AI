@@ -1,0 +1,21 @@
+dataset,record_key,field,observed_problem,example_value,investigation_note
+sales_raw,ROW0001,customer_id,missing value,None,Customer ID absent; transaction can still be counted if transaction evidence is valid.
+sales_raw,ROW0002,quantity,missing value,None,Quantity missing; do not impute without source evidence.
+sales_raw,ROW0003,store_id,invalid foreign key,S009,Store S009 is not in the store master.
+sales_raw,ROW0004,product_id,missing value,None,Product identifier missing.
+sales_raw,ROW0005,transaction_date,invalid date format/value,32/13/2026,Date cannot be parsed; quarantine pending source check.
+sales_raw,ROW0006,unit_price_inr,invalid negative price,-40.0,Negative unit price requires investigation.
+sales_raw,ROW0007,quantity,invalid negative quantity,-3,"Negative quantity may be a return, but no return type is recorded."
+sales_raw,ROW0008,unit_price_inr,price outlier,4000.0,Far above expected product prices; verify before using.
+sales_raw,ROW0009,quantity,quantity outlier,250,Unusually large quantity; compare with event order evidence.
+sales_raw,ROW0010,channel,inconsistent category,MOBILE-APP,Unknown channel; standard channel values are COUNTER and ONLINE.
+sales_raw,ROW0011,discount_inr_per_unit,discount exceeds unit price,75.0,Discount cannot exceed the listed unit price.
+sales_raw,ROW0012,transaction_id,missing transaction identifier,,Cannot safely deduplicate without source evidence.
+sales_raw,ROW0013,store_id,missing value,None,Store missing.
+sales_raw,ROW0014,transaction_date,inconsistent date format,2026/12/14,Date may be parseable but format differs from ISO standard.
+sales_raw,ROW0015,quantity,zero quantity,0,A zero-quantity transaction may be a void or data-entry error; verify.
+sales_raw,ROW0016,product_id,invalid foreign key,B999,Product B999 is not in the product master.
+sales_raw,ROW0017,customer_id,malformed identifier,C-??,Customer ID does not match expected C### format.
+sales_raw,ROW0018,unit_price_inr,missing value,None,Unit price missing.
+sales_raw,ROW0019,discount_inr_per_unit,invalid negative discount,-5.0,Negative discount needs investigation.
+sales_raw,ROW0020,channel,missing value,None,Sales channel missing.

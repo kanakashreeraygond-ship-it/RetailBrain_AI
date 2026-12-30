@@ -1,0 +1,7 @@
+check,result,explanation
+Transaction-ledger arithmetic,PASS,Both weekly net-sales subtotals were recalculated from original sales_raw.csv rows whose Task 4 decision is KEEP. Each weekly amount matched cleaned_sales.csv exactly.
+Daily report reconciliation,NOT RECONCILED,"All 14 selected daily reports differ from the retained transaction ledger in at least one of transaction count, units or revenue."
+10 December zero-sales report,CONFLICT,"Report says store closed and zero sales. Retained ledger contains 13 transactions, 36 units and ₹1,630 net sales. Raw source includes another row with missing transaction ID that was quarantined."
+16 December report revision,REVISION SELECTED,Two report versions exist. The revised version is used for daily/weekly report comparison; versions are not added together. Approval/audit evidence is still needed.
+Completeness of retained sales,LIMITED,"Quarantined/excluded rows are not included in the known subtotals. Their final treatment requires receipts, POS logs, payment/refund evidence or manager approval."
+Conclusion about actual week-over-week sales,NOT DEFINITIVE,"The retained ledger subtotal fell by 23.21%, but report mismatches and unresolved records prevent a definitive claim about actual store sales."

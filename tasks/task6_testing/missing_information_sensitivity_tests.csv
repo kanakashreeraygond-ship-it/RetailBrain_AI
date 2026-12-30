@@ -1,0 +1,5 @@
+test_id,change_made_in_separate_copy,affected_record,baseline_metric,scenario_metric,difference,expected_interpretation,result
+M01,One retained S001 transaction removed from a separate copy,ROW0035,21285.0,21245.0,40.0,Total known subtotal decreases by the removed row's net revenue; missing transaction cannot be inferred from remaining records.,PASS
+M02,All retained S001 records for 10 Dec removed from a separate copy,S001 / 2026-12-10,21285.0,19655.0,1630.0,"The computed subtotal drops by ₹1,630; report still says zero, so removing records does not resolve the conflict.",PASS
+M03,One ONLINE channel value blanked in a separate copy,ROW0001,9200.0,8960.0,240.0,"Overall net sales stay unchanged, but ONLINE subtotal becomes understated by that row; mark channel as unknown rather than guessing.",PASS
+M04,One daily report removed from a separate copy,2026-12-11,14.0,13.0,1.0,Reporting coverage becomes incomplete; missing report must not be treated as zero sales.,PASS

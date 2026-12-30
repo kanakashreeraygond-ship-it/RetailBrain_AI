@@ -1,0 +1,2 @@
+source_rows,distinct_nonblank_transaction_ids,preliminary_revenue_inr,rows_with_uncomputable_revenue,note
+308,299,55520.0,2,Unverified; includes duplicate uploads and anomalous records; not suitable for ordering decisions.

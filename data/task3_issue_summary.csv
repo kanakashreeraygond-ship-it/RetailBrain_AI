@@ -1,0 +1,20 @@
+issue_category,severity,affected_records,findings
+Confirmed zero sales,Info,1,1
+Duplicate transaction/upload,High,8,8
+Extreme unit-price outlier,High,1,1
+High-quantity outlier,High,2,2
+Inconsistent date format,Low,1,1
+Invalid date,High,1,1
+Invalid discount,High,3,3
+Invalid product reference,High,1,1
+Invalid store reference,High,1,1
+Large event order,Medium,1,1
+Missing daily report,High,1,1
+Missing value,Medium,7,7
+Multiple report versions,Medium,1,1
+Negative quantity,High,1,1
+Negative unit price,High,1,1
+Online order status,Medium,2,2
+Similar-looking genuine purchases,Low,1,1
+Unexpected channel,Medium,1,1
+Zero quantity,Medium,1,1

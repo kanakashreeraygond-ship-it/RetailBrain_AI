@@ -1,0 +1,5 @@
+store_id,store_name,source_rows,distinct_transaction_ids,raw_units,preliminary_revenue_inr,rows_with_uncomputable_revenue
+,,1,1,4.0,200.0,0
+S001,College Corner,154,151,529.0,26385.0,0
+S002,Family Fresh,152,147,651.0,28835.0,2
+S009,,1,1,2.0,100.0,0

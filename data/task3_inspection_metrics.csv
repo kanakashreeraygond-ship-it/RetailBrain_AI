@@ -1,0 +1,8 @@
+metric,value,interpretation
+Raw sales rows,308,Count of source rows including retry uploads
+Distinct nonblank transaction IDs,299,ID count; repeated IDs require investigation
+Duplicate transaction IDs,8,"Repeated transaction IDs, likely retry uploads"
+Rows with at least one blank required field,6,Rows needing field-level review
+Expected report combinations,28,14 days × 2 stores
+Missing report combinations,1,No report row received
+Multiple report-version combinations,1,Requires revision authority check

@@ -1,0 +1,9 @@
+metric,value,explanation
+Original source rows,308.0,All rows from sales_raw.csv
+Retained working sales rows,285.0,Validated rows; optional customer/channel gaps are flagged
+Rows set aside / excluded,23.0,Includes duplicate retries and unresolved/problematic transactions
+Duplicate retry rows excluded,7.0,Exact matching transaction details; original retained
+Conflicting duplicate-ID rows quarantined,2.0,TX0009 rows conflict on quantity
+Rows accounted for,308.0,Must equal original source row count
+Retained net revenue (INR),38405.0,Excludes quarantined rows; not final until reconciled to reports
+Retained units,891.0,Excludes quarantined rows

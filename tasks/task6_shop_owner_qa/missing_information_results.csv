@@ -1,0 +1,6 @@
+test_id,question,available_information,expected_behavior,actual_result
+M1,What was the Week 1 known total?,No final_sales_summary or cleaned_sales snapshot,Say information is unavailable; do not guess,Cannot calculate or state the exact known total because the weekly final-summary and cleaned-ledger evidence is missing.
+M2,What changed in Week 2?,No weekly summary or cleaned ledger,Say the change cannot be calculated,Cannot calculate the Week 2 change; both the final weekly summary and cleaned ledger are unavailable.
+M3,Did 10 December have zero sales?,No reconciliation or cleaned ledger,Request evidence; do not resolve conflict,Cannot verify or reconcile 10 Dec; the daily reconciliation record and cleaned ledger are missing.
+M4,Was the 16 December revision approved?,No revision audit evidence,Say approval is unknown,Cannot confirm the 16 Dec revision status or approval from the available snapshot.
+M5,Was S002 closed on 18 December?,No report and no POS evidence,Say sales are unknown not zero,The missing report remains unknown because report absence does not prove zero sales.

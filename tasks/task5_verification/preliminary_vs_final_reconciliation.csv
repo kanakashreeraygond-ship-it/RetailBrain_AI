@@ -1,0 +1,6 @@
+comparison_item,amount_inr,interpretation
+Preliminary S001 revenue,26385.0,Unverified raw calculation from all S001 source rows; includes duplicates and questionable records.
+Task 5 Week 1 known net subtotal,12040.0,Retained rows only; calculated as quantity × (unit price − discount per unit).
+Task 5 Week 2 known net subtotal,9245.0,Retained rows only; calculated as quantity × (unit price − discount per unit).
+Task 5 two-week known net subtotal,21285.0,Sum of the two retained-ledger subtotals; not a complete verified business total.
+Difference: preliminary less known subtotal,5100.0,"Not a single correction; reflects excluded duplicates, quarantined records, and validation changes."
